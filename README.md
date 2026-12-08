@@ -25,6 +25,7 @@ My leetcode Solution
 |  |
 | ------- |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/swapnil-2006/Leetcode-/tree/master/2343-query-kth-smallest-trimmed-number) |
+| [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -45,4 +46,16 @@ My leetcode Solution
 |  |
 | ------- |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/swapnil-2006/Leetcode-/tree/master/2343-query-kth-smallest-trimmed-number) |
+## Rolling Hash
+|  |
+| ------- |
+| [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+## String Matching
+|  |
+| ------- |
+| [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+## Hash Function
+|  |
+| ------- |
+| [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
 <!---LeetCode Topics End-->
