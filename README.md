@@ -24,6 +24,7 @@ My leetcode Solution
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/swapnil-2006/Leetcode-/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
 ## Divide and Conquer
@@ -58,4 +59,16 @@ My leetcode Solution
 |  |
 | ------- |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
