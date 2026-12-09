@@ -25,6 +25,7 @@ My leetcode Solution
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/swapnil-2006/Leetcode-/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
 ## Divide and Conquer
@@ -71,4 +72,13 @@ My leetcode Solution
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+## Stack
+|  |
+| ------- |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+## Greedy
+|  |
+| ------- |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 <!---LeetCode Topics End-->
