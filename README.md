@@ -27,6 +27,7 @@ My leetcode Solution
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
+| [0392-is-subsequence](https://github.com/swapnil-2006/Leetcode-/tree/master/0392-is-subsequence) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/swapnil-2006/Leetcode-/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [3029-minimum-time-to-revert-word-to-initial-state-i](https://github.com/swapnil-2006/Leetcode-/tree/master/3029-minimum-time-to-revert-word-to-initial-state-i) |
@@ -68,6 +69,7 @@ My leetcode Solution
 | [0022-generate-parentheses](https://github.com/swapnil-2006/Leetcode-/tree/master/0022-generate-parentheses) |
 | [0120-triangle](https://github.com/swapnil-2006/Leetcode-/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnil-2006/Leetcode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/swapnil-2006/Leetcode-/tree/master/0392-is-subsequence) |
 ## Backtracking
 |  |
 | ------- |
@@ -85,4 +87,8 @@ My leetcode Solution
 |  |
 | ------- |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/swapnil-2006/Leetcode-/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
