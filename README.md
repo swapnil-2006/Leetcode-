@@ -70,6 +70,7 @@ My leetcode Solution
 | [0120-triangle](https://github.com/swapnil-2006/Leetcode-/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnil-2006/Leetcode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/swapnil-2006/Leetcode-/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/swapnil-2006/Leetcode-/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -91,4 +92,16 @@ My leetcode Solution
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/swapnil-2006/Leetcode-/tree/master/0392-is-subsequence) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/swapnil-2006/Leetcode-/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/swapnil-2006/Leetcode-/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/swapnil-2006/Leetcode-/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
