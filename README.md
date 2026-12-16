@@ -11,6 +11,7 @@ My leetcode Solution
 | [0120-triangle](https://github.com/swapnil-2006/Leetcode-/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnil-2006/Leetcode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0746-min-cost-climbing-stairs](https://github.com/swapnil-2006/Leetcode-/tree/master/0746-min-cost-climbing-stairs) |
+| [1024-video-stitching](https://github.com/swapnil-2006/Leetcode-/tree/master/1024-video-stitching) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/swapnil-2006/Leetcode-/tree/master/2343-query-kth-smallest-trimmed-number) |
 ## Hash Table
 |  |
@@ -73,6 +74,7 @@ My leetcode Solution
 | [0392-is-subsequence](https://github.com/swapnil-2006/Leetcode-/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/swapnil-2006/Leetcode-/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/swapnil-2006/Leetcode-/tree/master/0746-min-cost-climbing-stairs) |
+| [1024-video-stitching](https://github.com/swapnil-2006/Leetcode-/tree/master/1024-video-stitching) |
 ## Backtracking
 |  |
 | ------- |
@@ -89,6 +91,7 @@ My leetcode Solution
 ## Greedy
 |  |
 | ------- |
+| [1024-video-stitching](https://github.com/swapnil-2006/Leetcode-/tree/master/1024-video-stitching) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/swapnil-2006/Leetcode-/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 ## Two Pointers
 |  |
